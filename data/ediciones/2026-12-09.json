@@ -1,0 +1,88 @@
+{
+ "bloques": {
+  "asoc_ciencia": [],
+  "asoc_noticias": [
+   {
+    "fecha": "2026-12-09",
+    "fuente_fiable": true,
+    "id": "asoc:https://www.22q13.info/pmd-in-den-medien",
+    "idioma": "de",
+    "link": "https://www.22q13.info/pmd-in-den-medien/",
+    "medio": "Phelan-McDermid-Gesellschaft e.V. (PMDG) · Alemania / Austria / Suiza",
+    "resumen": "In unserem Pressebereich gibt es zwei neue Artikel, in denen zwei Mitgliedsfamilien Einblicke in ihr Leben mit einem besonderen Kind geben. Einen herzlichen Dank an die Familien, dass sie dazu beitragen, das Phelan-McDermid-Syndrom bekannter zu machen und für Menschen mit Behinderung sensibilisieren.",
+    "resumen_es": "Hay dos nuevos artículos en nuestra área de prensa en los que dos familias miembros cuentan su visión de sus vidas con un niño especial. Muchas gracias a las familias por ayudar a dar a conocer mejor el síndrome de Phelan-McDermid y concienciar a las personas con discapacidad.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · asociación",
+    "titulo": "PMD in den Medien",
+    "titulo_es": "PMD en los medios"
+   }
+  ],
+  "asociacion": [],
+  "avances": [
+   {
+    "fecha": "2026-12-09",
+    "id": "n:gene therapy improved behavioral and cognitive measures in marmosets w",
+    "idioma": "en",
+    "link": "https://ua.news/en/dovkolo-svitu/genna-terapiia-pokrashchila-povedinkovi-i-kognitivni-pokazniki-u-marmozetok-iz-mutatsiieiu-gena-shank3-nature",
+    "medio": "UA.NEWS",
+    "origen": "bing",
+    "resumen": "A single intravenous dose of miniSHANK3 improved several behavioral and cognitive measures in marmosets with a SHANK3 mutation, Nature reports.",
+    "resumen_es": "Una única dosis intravenosa de miniSHANK3 mejoró varias medidas cognitivas y de comportamiento en titíes con una mutación SHANK3, informa Nature.",
+    "sin_traducir": false,
+    "titulo": "Gene therapy improved behavioral and cognitive measures in marmosets with a SHANK3 gene mutation — Nature",
+    "titulo_es": "La terapia génica mejoró las medidas conductuales y cognitivas en titíes con una mutación del gen SHANK3 — Naturaleza"
+   },
+   {
+    "fecha": "2026-12-09",
+    "hl": "en",
+    "id": "n:gene therapy improves phenotypes in a shank3 marmoset model of autism",
+    "idioma": "en",
+    "link": "https://www.nature.com/articles/s41586-026-11397-4",
+    "medio": "Nature",
+    "origen": "google",
+    "resumen": "",
+    "resumen_es": "",
+    "sin_traducir": false,
+    "titulo": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+    "titulo_es": "La terapia génica mejora los fenotipos en un modelo de autismo tití SHANK3",
+    "web_medio": "https://www.nature.com"
+   },
+   {
+    "fecha": "2026-12-09",
+    "hl": "en",
+    "id": "n:minishank3 therapy improved measures in shank3 mutant marmosets nature",
+    "idioma": "en",
+    "link": "https://ua.news/en/dovkolo-svitu/genna-terapiia-pokrashchila-povedinkovi-i-kognitivni-pokazniki-u-marmozetok-iz-mutatsiieiu-gena-shank3-nature",
+    "medio": "UA.NEWS",
+    "origen": "google",
+    "resumen": "A single intravenous dose of miniSHANK3 improved several behavioral and cognitive measures in marmosets with a SHANK3 mutation, Nature reports.",
+    "resumen_es": "Una única dosis intravenosa de miniSHANK3 mejoró varias medidas cognitivas y de comportamiento en titíes con una mutación SHANK3, informa Nature.",
+    "sin_traducir": false,
+    "titulo": "miniSHANK3 therapy improved measures in SHANK3-mutant marmosets — Nature",
+    "titulo_es": "La terapia miniSHANK3 mejoró las medidas en titíes mutantes SHANK3 — Naturaleza",
+    "web_medio": "https://ua.news"
+   }
+  ],
+  "ensayos": [],
+  "menciones": [],
+  "organizaciones": [],
+  "publicaciones": [
+   {
+    "doi": "https://doi.org/10.3389/fimmu.2026.1987928",
+    "fecha": "2026-12-09",
+    "id": "pmid:43157372",
+    "idioma": "en",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43157372/",
+    "medio": "Frontiers in immunology",
+    "resumen": "Synaptogyrins (SYNGRs) were historically regarded as specialized presynaptic vesicle proteins with restricted neuronal functions. Emerging structural biology, genome-wide association studies (GWAS), and host-pathogen interaction models now reveal them as conserved membrane modulators with broad therapeutic potential across neurological, immune, and infectious disease contexts.",
+    "resumen_es": "Las sinaptogirinas (SYNGR) fueron consideradas históricamente como proteínas de vesículas presinápticas especializadas con funciones neuronales restringidas. La biología estructural emergente, los estudios de asociación de todo el genoma (GWAS) y los modelos de interacción huésped-patógeno ahora los revelan como moduladores de membrana conservados con un amplio potencial terapéutico en contextos de enfermedades neurológicas, inmunes e infecciosas.",
+    "sin_traducir": false,
+    "tipo": "Revisión",
+    "titulo": "Synaptogyrins as MARVEL-domain modulators of vesicle trafficking, immune regulation and therapeutic opportunity in human disease.",
+    "titulo_es": "Sinaptogirinas como moduladores del dominio MARVEL del tráfico de vesículas, regulación inmune y oportunidades terapéuticas en enfermedades humanas."
+   }
+  ]
+ },
+ "fecha": "2026-12-09",
+ "generado": "09/12/2026 23:44"
+}
