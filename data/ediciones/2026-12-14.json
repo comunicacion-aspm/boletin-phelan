@@ -1,0 +1,86 @@
+{
+ "bloques": {
+  "asoc_ciencia": [
+   {
+    "fecha": "2026-12-13",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/Dg5-64MRr0Y/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/Dg5-64MRr0Y/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "Meagen and her family dream of meaningful treatments that help Gus develop new skills and open up, so they can truly get to know him. They also hope the future of PMS care brings better insurance coverage and wider access to treatments for every family. CureSHANK continues to work with drug developers and researchers in the PMS field to keep all partners moving forward and progressing toward real treatments.",
+    "resumen_es": "Meagen y su familia sueñan con tratamientos significativos que ayuden a Gus a desarrollar nuevas habilidades y abrirse para poder conocerlo verdaderamente. También esperan que el futuro de la atención del síndrome de Phelan-McDermid traiga una mejor cobertura de seguro y un acceso más amplio a los tratamientos para todas las familias. CureSHANK continúa trabajando con desarrolladores de fármacos e investigadores en el campo del síndrome de Phelan-McDermid para que todos los socios sigan avanzando y avanzando hacia tratamientos reales.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Episode 7: Meagen · Hopes for the Future",
+    "titulo_es": "Episodio 7: Meagen · Esperanzas para el futuro"
+   },
+   {
+    "fecha": "2026-12-13",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/Dg5x1fbTWzE/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/Dg5x1fbTWzE/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "Avis hopes that the future brings any improvements for our PMS loved ones. And one day, ultimately, a cure. At CureSHANK, we know firsthand how profoundly PMS impacts our children’s lives. We are determined to change what is possible for them by driving forward therapeutic development.",
+    "resumen_es": "Avis espera que el futuro traiga mejoras para nuestros seres queridos con síndrome de Phelan-McDermid. Y algún día, por fin, una cura. En CureSHANK, sabemos de primera mano cuán profundamente el síndrome de Phelan-McDermid afecta la vida de nuestros hijos. Estamos decididos a cambiar lo que sea posible para ellos impulsando el desarrollo terapéutico.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Episode 6: Avis · Hopes for the Future",
+    "titulo_es": "Episodio 6: Avis · Esperanzas para el futuro"
+   },
+   {
+    "fecha": "2026-12-13",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/Dg5ksbgz54v/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/Dg5ksbgz54v/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "Martha and her family haven’t lost hope. Even though they’ve reached acceptance, they still wish for treatments or a cure that could give Matthew a better life. At CureSHANK, we’re working towards a better life for every individual impacted by Phelan-McDermid syndrome. And we will relentlessly push progress forward to bring this vision to life. Together, we can put hope in action for the future of PMS research and treatment development.",
+    "resumen_es": "Martha y su familia no han perdido la esperanza. Aunque han alcanzado la aceptación, todavía desean tratamientos o una cura que pueda darle a Matthew una vida mejor. En CureSHANK, trabajamos para lograr una vida mejor para cada persona afectada por el síndrome de Phelan-McDermid. E impulsaremos incansablemente el progreso para hacer realidad esta visión. Juntos, podemos poner la esperanza en acción para el futuro de la investigación y el desarrollo de tratamientos para el síndrome de Phelan-McDermid.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Episode 5: Martha · Hopes for the Future",
+    "titulo_es": "Episodio 5: Martha · Esperanzas para el futuro"
+   },
+   {
+    "fecha": "2026-12-12",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/Dg3Hqj_TLpf/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/Dg3Hqj_TLpf/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "Joanna actively participates in Phelan-McDermid syndrome research not only for her son, Saly, but for every individual impacted by PMS. She hopes that, by helping to shape the future of PMS care, she can save families from trauma. At CureSHANK, we’re building a better future everyone impacted by PMS alongside families like Joanna’s. Support for research and treatment development today accelerates tomorrow’s scientific advancements.",
+    "resumen_es": "Joanna participa activamente en la investigación del síndrome de Phelan-McDermid no solo para su hijo, Saly, sino para cada persona afectada por el síndrome de Phelan-McDermid. Espera que, al ayudar a dar forma al futuro de la atención del síndrome de Phelan-McDermid, pueda salvar a las familias del trauma. En CureSHANK, estamos construyendo un futuro mejor para todos los afectados por el síndrome de Phelan-McDermid junto con familias como la de Joanna. El apoyo a la investigación y el desarrollo de tratamientos hoy acelera los avances científicos del mañana.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Episode 4: Joanna · Hopes for the Future",
+    "titulo_es": "Episodio 4: Joanna · Esperanzas para el futuro"
+   }
+  ],
+  "asoc_noticias": [],
+  "asociacion": [],
+  "avances": [],
+  "ensayos": [],
+  "menciones": [],
+  "organizaciones": [],
+  "publicaciones": [
+   {
+    "doi": "",
+    "fecha": "2026-12-11",
+    "id": "ppr:PPR1390929",
+    "idioma": "en",
+    "link": "https://doi.org/10.64898/2026.12.10.772831",
+    "medio": "bioRxiv",
+    "resumen": "Individuals with autism spectrum disorder (ASD) can be either over- or under-responsive to touch, yet the neural basis of this heterogeneity is poorly understood. Tactile symptoms are particularly common in Phelan-McDermid syndrome (PMS), caused by haploinsufficiency of the synaptic gene SHANK3.Studies in Shank3-mutant mice have focused on local cortical circuits, leaving cortex-wide dynamics and their dependence on brain state largely unexplored.",
+    "resumen_es": "Las personas con trastorno del espectro autista (TEA) pueden responder excesiva o insuficientemente al tacto, pero la base neuronal de esta heterogeneidad no se comprende bien. Los síntomas táctiles son particularmente comunes en el síndrome de Phelan-McDermid (SPM), causado por la haploinsuficiencia del gen sináptico SHANK3. Los estudios en ratones con mutación Shank3 se han centrado en los circuitos corticales locales, dejando en gran medida inexploradas la dinámica de toda la corteza y su dependencia del estado del cerebro.",
+    "sin_traducir": false,
+    "tipo": "Preprint (sin revisión por pares)",
+    "titulo": "Brain state-dependent reorganization of cortex-wide tactile responses in Shank3 mutant mice",
+    "titulo_es": "Reorganización dependiente del estado cerebral de las respuestas táctiles de toda la corteza en ratones mutantes Shank3"
+   }
+  ]
+ },
+ "fecha": "2026-12-14",
+ "generado": "14/12/2026 08:35"
+}
