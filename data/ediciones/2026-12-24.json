@@ -1,0 +1,87 @@
+{
+ "bloques": {
+  "asoc_ciencia": [
+   {
+    "fecha": "2026-12-23",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhTOCQUFxNI/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhTOCQUFxNI/",
+    "medio": "Phelan-McDermid Syndrome Foundation (PMSF) · Instagram",
+    "resumen": "In a study published in Nature, an MIT-led team including Dr. Guoping Feng tested a gene therapy that delivers a shortened version of SHANK3, called a minigene. Here’s what the researchers found in two animal models with Shank3 mutations. 🐭 In mice, treatment shortly after birth improved social behavior, movement and signaling between brain cells. The mice also showed less anxiety-like behavior.",
+    "resumen_es": "En un estudio publicado en Nature, un equipo dirigido por el MIT, incluido el Dr. Guoping Feng, probó una terapia genética que administra una versión abreviada de SHANK3, llamada minigen. Esto es lo que encontraron los investigadores en dos modelos animales con mutaciones Shank3. 🐭 En ratones, el tratamiento poco después del nacimiento mejoró el comportamiento social, el movimiento y la señalización entre las células cerebrales. Los ratones también mostraron un comportamiento menos ansioso.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "🧬 New research on a SHANK3 minigene offers an encouraging step forward for the Phelan-McDermid syndrome community. 💚",
+    "titulo_es": "🧬 Una nueva investigación sobre un minigen SHANK3 ofrece un alentador paso adelante para la comunidad del síndrome de Phelan-McDermid. 💚"
+   },
+   {
+    "fecha": "2026-12-23",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhTrG7Yzfu4/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhTrG7Yzfu4/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "As an organization led by PMS parents, CureSHANK’s work is driven by our commitment to change what is possible for PMS families by driving forward therapeutic development. As these promising therapeutic approaches advance, CureSHANK is actively working with industry partners to make these opportunities globally accessible.",
+    "resumen_es": "Como organización dirigida por padres con síndrome de Phelan-McDermid, el trabajo de CureSHANK está impulsado por nuestro compromiso de cambiar lo que es posible para las familias con síndrome de Phelan-McDermid impulsando el desarrollo terapéutico. A medida que avanzan estos enfoques terapéuticos prometedores, CureSHANK está trabajando activamente con socios de la industria para hacer que estas oportunidades sean accesibles a nivel mundial.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Janet touches on the importance of community for people impacted by Phelan-McDermid syndrome.",
+    "titulo_es": "Janet aborda la importancia de la comunidad para las personas afectadas por el síndrome de Phelan-McDermid."
+   },
+   {
+    "fecha": "2026-12-23",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhTZFh9mKBi/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhTZFh9mKBi/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "19 sites have been activated. Study Type: Phase 3 Interventional Clinical Trial Age Range: children with PMS 3-12 years old Eligibility criteria apply Locations: Alabama, California, District of Columbia, Georgia, Illinois, Maryland, Massachusetts, Michigan, New York, Ohio, Texas, Virginia, and Toronto, Canada The Koala study is evaluating an investigational treatment in children with Phelan-McDermid syndrome.",
+    "resumen_es": "Se han activado 19 sitios. Tipo de estudio: Ensayo clínico intervencionista de fase 3 Rango de edad: niños con síndrome de Phelan-McDermid de 3 a 12 años Se aplican criterios de elegibilidad Ubicaciones: Alabama, California, Distrito de Columbia, Georgia, Illinois, Maryland, Massachusetts, Michigan, Nueva York, Ohio, Texas, Virginia y Toronto, Canadá El estudio Koala está evaluando un tratamiento en investigación en niños con síndrome de Phelan-McDermid.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "A Phase 3 Clinical Trial in Children with Phelan-McDermid Syndrome (PMS), KOALA, is currently enrolling participants.",
+    "titulo_es": "Actualmente, se está inscribiendo participantes en un ensayo clínico de fase 3 en niños con síndrome de Phelan-McDermid (SPM), KOALA."
+   }
+  ],
+  "asoc_noticias": [
+   {
+    "fecha": "2026-12-23",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhSfhq0CldU/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhSfhq0CldU/",
+    "medio": "Felaniątka (grupo dentro de Fundacja Sedeka) · Instagram",
+    "resumen": "Fundacja Sedeka • j. angielski dla seniorów",
+    "resumen_es": "Fundación Sedeka • Inglés para personas mayores",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Merry Christmas everyone! 🎄✨️",
+    "titulo_es": "¡Feliz Navidad a todos! 🎄✨️"
+   }
+  ],
+  "asociacion": [],
+  "avances": [],
+  "ensayos": [],
+  "menciones": [],
+  "organizaciones": [],
+  "publicaciones": [
+   {
+    "doi": "https://doi.org/10.1021/acs.jproteome.5b00981",
+    "fecha": "2026-12-24",
+    "id": "pmid:43228857",
+    "idioma": "en",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43228857/",
+    "medio": "Communications biology",
+    "resumen": "Microglia are essential for brain homeostasis, yet their roles in the aged brain remain poorly defined. Using microRNA (miRNA) profiling, cellular-resolution spatial transcriptomics, and bulk proteomics in 21-month-old mice, we characterize sex-dimorphic responses to microglial depletion via CSF1R inhibition (PLX5622 treatment).",
+    "resumen_es": "La microglía es esencial para la homeostasis del cerebro, pero sus funciones en el cerebro envejecido siguen estando mal definidas. Utilizando perfiles de microARN (miARN), transcriptómica espacial de resolución celular y proteómica masiva en ratones de 21 meses, caracterizamos las respuestas sexualmente dimórficas al agotamiento microglial mediante la inhibición de CSF1R (tratamiento con PLX5622).",
+    "sin_traducir": false,
+    "tipo": "Artículo",
+    "titulo": "Sex divergent responses to microglial depletion suggest distinct regulatory dependencies in the aged brain.",
+    "titulo_es": "Las respuestas divergentes entre sexos al agotamiento microglial sugieren distintas dependencias regulatorias en el cerebro envejecido."
+   }
+  ]
+ },
+ "fecha": "2026-12-24",
+ "generado": "24/12/2026 08:36"
+}
