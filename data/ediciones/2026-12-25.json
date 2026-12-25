@@ -1,0 +1,86 @@
+{
+ "bloques": {
+  "asoc_ciencia": [],
+  "asoc_noticias": [
+   {
+    "fecha": "2026-12-24",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhWJDsuGG2X/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhWJDsuGG2X/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "#HappyHolidays #GivingSeason #HolidaySeason",
+    "resumen_es": "#FelicesVacaciones #GivingSeason #HolidaySeason",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "From all of us at CureSHANK, we wish you a safe and happy holiday season!",
+    "titulo_es": "¡De parte de todos nosotros en CureSHANK, le deseamos unas felices y seguras fiestas!"
+   },
+   {
+    "fecha": "2026-12-24",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhUuTfNgUdu/",
+    "idioma": "pl",
+    "link": "https://www.instagram.com/p/DhUuTfNgUdu/",
+    "medio": "Felaniątka (grupo dentro de Fundacja Sedeka) · Instagram",
+    "resumen": "Zdrowych i wesołych Świąt życzy zespół Fundacji Sedeka! 🩷",
+    "resumen_es": "¡El equipo de Fundación Sedeka os desea una feliz y saludable Navidad! 🩷",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Zdrowych i wesołych Świąt życzy zespół Fundacji Sedeka! 🩷",
+    "titulo_es": "¡El equipo de Fundación Sedeka os desea una feliz y saludable Navidad! 🩷"
+   }
+  ],
+  "asociacion": [],
+  "avances": [],
+  "ensayos": [],
+  "menciones": [],
+  "organizaciones": [],
+  "publicaciones": [
+   {
+    "doi": "https://doi.org/10.1093/gpbjnl/qzag126",
+    "fecha": "2026-12-25",
+    "id": "pmid:43240075",
+    "idioma": "en",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43240075/",
+    "medio": "Genomics, proteomics & bioinformatics",
+    "resumen": "Colorectal cancer is a heterogeneous disease with substantial differences across anatomical subsites; however, whether there is a distinct genetic architecture between sublocations still remains unclear, particularly in East Asian (EAS) populations. Here, we performed a Chinese multi-center genome-wide association study (GWAS) meta-analysis comprising 3089 cases and 4843 controls, and identified three novel subsite-specific colorectal cancer risk loci, including rs3767605 (1p13.2, near OVGP1) and rs73175134…",
+    "resumen_es": "El cáncer colorrectal es una enfermedad heterogénea con diferencias sustanciales entre subsitios anatómicos; sin embargo, aún no está claro si existe una arquitectura genética distinta entre las sububicaciones, particularmente en las poblaciones de Asia Oriental (EAS). Aquí, realizamos un metanálisis del estudio de asociación de genoma completo (GWAS) multicéntrico chino que comprende 3089 casos y 4843 controles, e identificamos tres nuevos loci de riesgo de cáncer colorrectal específicos de subsitio, incluidos rs3767605 (1p13.2, cerca de OVGP1) y rs73175134...",
+    "sin_traducir": false,
+    "tipo": "Artículo",
+    "titulo": "Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites.",
+    "titulo_es": "Arquitectura genética distinta del cáncer colorrectal en subsitios anatómicos."
+   },
+   {
+    "doi": "https://doi.org/10.3390/jimaging12120655",
+    "fecha": "2026-12-25",
+    "id": "pmid:43238337",
+    "idioma": "en",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43238337/",
+    "medio": "Journal of imaging",
+    "resumen": "Multiparametric magnetic resonance imaging (MRI) can capture brain structure, tissue microstructure, and functional connectivity in rodent models of neurological conditions. Multiparametric acquisitions in rodents are established, but documented analysis cascades that carry volumetric, diffusion, and functional data to a joint readout in the same animals, under routine preclinical group sizes and scan times, remain limited.",
+    "resumen_es": "La resonancia magnética (MRI) multiparamétrica puede capturar la estructura del cerebro, la microestructura del tejido y la conectividad funcional en modelos de afecciones neurológicas en roedores. Se han establecido adquisiciones multiparamétricas en roedores, pero las cascadas de análisis documentadas que transportan datos volumétricos, de difusión y funcionales a una lectura conjunta en los mismos animales, bajo tamaños de grupo preclínicos de rutina y tiempos de exploración, siguen siendo limitadas.",
+    "sin_traducir": false,
+    "tipo": "Artículo",
+    "titulo": "Methodological MRI Triad: A Multimodal Neuroimaging Framework Combining Volumetric, Diffusion, and Functional Data in a Preclinical Model.",
+    "titulo_es": "Tríada metodológica de resonancia magnética: un marco de neuroimagen multimodal que combina datos volumétricos, de difusión y funcionales en un modelo preclínico."
+   },
+   {
+    "doi": "https://doi.org/10.3390/reports9040403",
+    "fecha": "2026-12-25",
+    "id": "pmid:43239347",
+    "idioma": "en",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43239347/",
+    "medio": "Reports (MDPI)",
+    "resumen": "and Clinical Significance: The diagnostic management of concurrent genetic conditions may be hindered by diagnostic overshadowing, whereby a known diagnosis discourages further investigation of atypical clinical features. This report highlights the clinical relevance of a dual genetic diagnosis involving a sex chromosome aneuploidy and a monogenic neurodevelopmental disorder.",
+    "resumen_es": "e Importancia clínica: el tratamiento diagnóstico de afecciones genéticas concurrentes puede verse obstaculizado por un ensombrecimiento del diagnóstico, por el cual un diagnóstico conocido desalienta una mayor investigación de las características clínicas atípicas. Este informe destaca la relevancia clínica de un diagnóstico genético dual que involucra una aneuploidía de los cromosomas sexuales y un trastorno monogénico del desarrollo neurológico.",
+    "sin_traducir": false,
+    "tipo": "Caso clínico",
+    "titulo": "Co-Occurrence of Klinefelter and Phelan-McDermid Syndromes in a Pediatric Patient: A Case Report.",
+    "titulo_es": "Co-ocurrencia de los síndromes de Klinefelter y Phelan-McDermid en un paciente pediátrico: reporte de un caso."
+   }
+  ]
+ },
+ "fecha": "2026-12-25",
+ "generado": "25/12/2026 08:51"
+}
