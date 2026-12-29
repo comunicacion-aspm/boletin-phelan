@@ -1,0 +1,60 @@
+{
+ "bloques": {
+  "asoc_ciencia": [
+   {
+    "fecha": "2026-12-28",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhgQcJszN7n/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhgQcJszN7n/",
+    "medio": "CureSHANK · Instagram",
+    "resumen": "Her story touches on her daughter’s regression, or the loss of previously acquired skills. Regression is a concern for many families, underscoring the need for treatments that can prevent or lessen its occurrence. In CureSHANK’s Voice of the Patient Report, 33% of PMS parents identified regression as a top health concern.",
+    "resumen_es": "Su historia aborda la regresión de su hija, o la pérdida de habilidades previamente adquiridas. La regresión es una preocupación para muchas familias, lo que subraya la necesidad de tratamientos que puedan prevenir o disminuir su aparición. En el Informe La Voz del Paciente de CureSHANK, el 33% de los padres con síndrome de Phelan-McDermid identificaron la regresión como uno de los principales problemas de salud.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "Stefanie shares an important perspective on the daily challenges families face with their PMS loved ones.",
+    "titulo_es": "Stefanie comparte una perspectiva importante sobre los desafíos diarios que enfrentan las familias con sus seres queridos con síndrome de Phelan-McDermid."
+   }
+  ],
+  "asoc_noticias": [
+   {
+    "fecha": "2026-12-29",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhheHMeCrP0/",
+    "idioma": "pl",
+    "link": "https://www.instagram.com/p/DhheHMeCrP0/",
+    "medio": "Felaniątka (grupo dentro de Fundacja Sedeka) · Instagram",
+    "resumen": "W czwartek 31 grudnia biuro Fundacji będzie nieczynne. Przepraszamy za ewentualne niedogodności.",
+    "resumen_es": "La oficina de la Fundación estará cerrada el jueves 31 de diciembre. Pedimos disculpas por cualquier inconveniente.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "W czwartek 31 grudnia biuro Fundacji będzie nieczynne. Przepraszamy za ewentualne niedogodności.",
+    "titulo_es": "La oficina de la Fundación estará cerrada el jueves 31 de diciembre. Pedimos disculpas por cualquier inconveniente."
+   }
+  ],
+  "asociacion": [],
+  "avances": [
+   {
+    "fecha": "2026-12-29",
+    "hl": "en",
+    "id": "n:neuren pharmaceuticals asx neu advances koala trial in phelan mcdermid",
+    "idioma": "en",
+    "link": "https://kalkinemedia.com/au/stocks/healthcare/neuren-pharmaceuticals-asxneu-advances-koala-trial-in-phelan-mcdermid",
+    "medio": "Kalkine Media",
+    "origen": "google",
+    "resumen": "",
+    "resumen_es": "",
+    "sin_traducir": false,
+    "titulo": "Neuren Pharmaceuticals (ASX:NEU) Advances KOALA Trial in Phelan-McDermid",
+    "titulo_es": "Neuren Pharmaceuticals (ASX:NEU) avanza en el ensayo KOALA en Phelan-McDermid",
+    "web_medio": "https://kalkinemedia.com"
+   }
+  ],
+  "ensayos": [],
+  "menciones": [],
+  "organizaciones": [],
+  "publicaciones": []
+ },
+ "fecha": "2026-12-29",
+ "generado": "29/12/2026 16:58"
+}
