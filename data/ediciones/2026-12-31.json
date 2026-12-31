@@ -1,0 +1,29 @@
+{
+ "bloques": {
+  "asoc_ciencia": [],
+  "asoc_noticias": [
+   {
+    "fecha": "2026-12-31",
+    "fuente_fiable": true,
+    "id": "ig:https://www.instagram.com/p/DhnZJxzlF2_/",
+    "idioma": "en",
+    "link": "https://www.instagram.com/p/DhnZJxzlF2_/",
+    "medio": "Phelan-McDermid Syndrome Foundation (PMSF) · Instagram",
+    "resumen": "As the year comes to a close, here’s what your support helps make possible: 💚 CONNECT: More than 2,400 support connections in 2026, our largest Family Conference yet, and a growing global community. 🧡 CARE: A Clinical Care Network of 16 single-specialty clinics and two multidisciplinary clinics, helping families access specialized expertise at every age.",
+    "resumen_es": "A medida que el año llega a su fin, esto es lo que su apoyo ayuda a hacer posible: 💚 CONECTAR: Más de 2,400 conexiones de apoyo en 2026, nuestra Conferencia Familiar más grande hasta el momento y una comunidad global en crecimiento. 🧡 CARE: Una red de atención clínica de 16 clínicas de una sola especialidad y dos clínicas multidisciplinarias, que ayudan a las familias a acceder a experiencia especializada en todas las edades.",
+    "sin_traducir": false,
+    "tipo": "Fuente fiable · Instagram de la asociación",
+    "titulo": "More than two decades of progress. One more chance to give in 2026.",
+    "titulo_es": "Más de dos décadas de progreso. Una oportunidad más para dar en 2026."
+   }
+  ],
+  "asociacion": [],
+  "avances": [],
+  "ensayos": [],
+  "menciones": [],
+  "organizaciones": [],
+  "publicaciones": []
+ },
+ "fecha": "2026-12-31",
+ "generado": "31/12/2026 16:40"
+}
